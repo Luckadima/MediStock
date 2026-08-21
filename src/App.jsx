@@ -494,3 +494,5 @@ function ReserveModal({medicine,pharmacy,state,setState,reserve,reservation,goPi
     </div>
   );
 }
+
+export default App;
